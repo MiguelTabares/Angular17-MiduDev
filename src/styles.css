@@ -1,0 +1,11 @@
+/* You can add global styles to this file, and also import other style files */
+:root {
+    color-scheme: light dark;
+}
+
+body {
+    font-family: 'Dank Mono';
+    color: rgb(233, 62, 96);
+    font-weight: bolder;
+    margin: 0;
+}
